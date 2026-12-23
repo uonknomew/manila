@@ -62,4 +62,8 @@ open build/Manila.app
 - The idea came from trying [Flairy](https://apps.apple.com/us/app/flairy-custom-folder-icons/id6785116899). Manila is written from scratch and shares no code or artwork with it.
 - Built with Claude Code.
 
+## Something broken?
+
+[Open an issue](https://github.com/uonknomew/manila/issues/new) and say what happened and which macOS you're on. Requests are welcome there too.
+
 MIT licensed.
